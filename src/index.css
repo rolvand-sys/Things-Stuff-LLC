@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --cv-primary: #065634;
+  --cv-primary-dark: #043F26;
+  --cv-accent: #EED9BE;
+  --cv-light-green: #7AD1A3;
+  --cv-dark-surface: #065634;
+  --cv-dark-card: #043F26;
+  --cv-brown: #4B3830;
+  --cv-brown-dark: #382922;
+  --cv-cream: #FAF4EC;
+  --cv-cream-border: #E4D5C1;
+}
+
+@theme {
+  --font-display: "Alfa Slab One", Georgia, serif;
+  --font-sans: "Lora", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 7.5rem;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+.wood-grain-band {
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(238, 217, 190, 0.04) 0px,
+      rgba(238, 217, 190, 0.04) 2px,
+      transparent 2px,
+      transparent 16px
+    ),
+    linear-gradient(135deg, #043F26 0%, #065634 55%, #032B19 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@page {
+  size: letter;
+  margin: 0.45in;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #4B3830 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@keyframes voiceBar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}

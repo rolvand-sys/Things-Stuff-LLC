@@ -1,0 +1,10 @@
+{
+  "name": "Things & Stuff LLC",
+  "description": "Things & Stuff LLC | Tractor, Skid Steer & Excavation Services in Lakeland & Polk County, FL\n2506 Timbercreek Loop E., Lakeland, FL 33805 · (863) 640-3601 · thingsandstuff@earthlink.net\nLand Clearing • Excavation & Grading • Pool & Concrete Demolition • Dumpster Rental & Haul-Away",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
